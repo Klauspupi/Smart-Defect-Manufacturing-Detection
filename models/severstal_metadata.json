@@ -1,0 +1,15 @@
+{
+  "dataset": "severstal",
+  "class_names": [
+  "rolled-in_scale",
+  "patches",
+  "crazing",
+  "pitted_surface"
+],
+  "image_size": [
+    256,
+    800
+  ],
+  "best_dice": 0.14563020313985908,
+  "mask_threshold": 0.5
+}
